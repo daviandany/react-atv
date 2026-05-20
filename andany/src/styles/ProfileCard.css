@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #808080;
+    font-family: Arial, sans-serif;
+}
+
+.profile-card {
+    width: 320px;
+    padding: 24px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #1e1e2f, #2a2a40);
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.profile-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #00d4ff;
+}
+
+.follow {
+    background: #00d4ff;
+    color: #111;
+}
+
+.following {
+    background: #4caf50;
+    color: white;
+}
